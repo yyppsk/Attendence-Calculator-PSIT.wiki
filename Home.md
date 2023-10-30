@@ -33,3 +33,13 @@ The application consists of two main functionalities:
      - Future OA Delegation (expected delegations in the future)
    - Click on the "Calculate" button.
    - The calculator will estimate the number of allowable absences or delegations you can have to maintain a 90% attendance percentage.
+
+## Instructions of Usage
+- Attendence Calculator
+   - **Total Academic Lectures :**  Here you must enter the number of lectures that are shown on erp. Example : *Total Lectures till today might be 545.*
+   - **Total Absent Lectures :**  Here you must enter the number of absents that are shown on erp. Example : *Total Absents till today might be 45.*
+   - **OA Delegation Lectures:**  Here you must enter the number of OA Or any Similar delegations that are shown on erp. Example : *Total delegations till today might be 24.*
+   - You are required to calculate your main attendence first for using required Delegations or Possible absents for future to maintain a 90% criteria. (Results can vary by +1 or -1 Day).
+ - Future Delegation Calculator / Possible Absent Calculator
+    - Future academic lectures are assumption based lectures, it can be any number of lectures that may occur for that particular semester.
+ 
